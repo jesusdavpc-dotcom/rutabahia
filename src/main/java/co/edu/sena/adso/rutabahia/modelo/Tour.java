@@ -33,8 +33,8 @@ public class Tour {
  
     @NotNull(message = "Escriba el precio")
     @Min(value = 10000, message = "El precio mínimo es $10.000")
-    @Column(nullable = false)
-    private Integer precio;
+    @Column(nullable = false, precision = 10, scale = 2)
+    private Double precio;
  
     @NotNull(message = "Escriba el cupo")
     @Min(value = 1, message = "Mínimo 1 pasajero")
@@ -48,8 +48,8 @@ public class Tour {
     public void setNombre(String nombre) { this.nombre = nombre; }
     public String getDestino() { return destino; }
     public void setDestino(String destino) { this.destino = destino; }
-    public Integer getPrecio() { return precio; }
-    public void setPrecio(Integer precio) { this.precio = precio; }
+    public Double getPrecio() { return precio; }
+    public void setPrecio(Double precio) { this.precio = precio; }
     public Integer getCupo() { return cupo; }
     public void setCupo(Integer cupo) { this.cupo = cupo; }
 }
